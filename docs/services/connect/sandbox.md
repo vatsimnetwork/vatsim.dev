@@ -30,17 +30,18 @@ The password for every account is the same as the account's VATSIM ID.
 | 10000005  | Five Web   | auth.dev5@vatsim.net   | C1 Controller        | IR            | APAC    | WA        | AFG         |
 | 10000006  | Six Web    | auth.dev6@vatsim.net   | C3 Senior Controller | IR            | EMEA    | EUD       | IRL         |
 | 10000007  | Seven Web  | auth.dev7@vatsim.net   | I1 Student           | CMEL          | EMEA    | GBR       |             |
-| 10000008  | Eight Web  | auth.dev8@vatsim.net   | I3 Senior Instructor | CMEL          | EMEA    | MENA      |             |
+| 10000008  | Eight Web  | auth.dev8@vatsim.net   | I2 Senior Instructor | CMEL          | EMEA    | MENA      |             |
 | 10000009  | Nine Web   | auth.dev9@vatsim.net   | SUP Supervisor       | ATPL          | EMEA    | SAF       |             |
-| 10000010  | Ten Web    | auth.dev10@vatsim.net  | ADM Administrator    | ATPL          | EMEA    | EUD       | FRA         |
+| 10000010  | Ten Web    | auth.dev10@vatsim.net  | ADM Administrator    | FE            | EMEA    | EUD       | FRA         |
 
 ## OAuth Clients
 
-To obtain client credentials, sign in with any of the accounts listed above and
-navigate to "Manage OAuth organizations" in the sidebar. Your account will
-automatically have access to the "VATSIM Connect Demo" organization &mdash;
-creating an organization is not necessary. Select the "OAuth clients" tab and
-click the "Add client" button to create a new set of credentials.
+The test accounts above can't manage organizations or clients. To get client
+credentials, use your own VATSIM account. It must be active and have passed P0.
 
-Please be courteous and do not delete other developers' clients. If you no
-longer need your test client, please delete it to remove clutter.
+1. On the sandbox sign-in page, under "Managing OAuth clients?", select "Sign in
+   with your VATSIM account". You sign in on auth.vatsim.net, so the sandbox
+   never sees your password.
+2. Create an organization with "Create new organization". Sandbox organizations
+   are approved immediately.
+3. Open "OAuth Clients" and click "New OAuth Client".
