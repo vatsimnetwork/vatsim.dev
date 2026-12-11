@@ -17,6 +17,6 @@ that are available to the public.
 :::note
 
 Any requests for FSD/AFV access for newly developed pilot and atc clients will be rejected until further notice.
-For updates, please join the **VATSIM Developers** discord via [https://community.vatsim.net/]
+For updates, please join the **VATSIM Developers** discord via [https://community.vatsim.net/](https://community.vatsim.net/)
 
 :::
